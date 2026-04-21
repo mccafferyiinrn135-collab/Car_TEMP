@@ -1,0 +1,30 @@
+# dot files
+/.vscode/launch.json
+/.vscode/*.log
+/.vscode/*.lock
+/.settings
+/.eide/log
+/.eide.usr.ctx.json
+
+# project out
+/build
+/bin
+/obj
+/out
+/car_temp
+
+# eide template
+*.ept
+*.eide-template
+
+# Keil/MDK user and build artifacts
+*.uvguix.*
+*.uvoptx
+*.crf
+*.d
+*.o
+*.axf
+*.map
+*.hex
+*.htm
+*.lst
